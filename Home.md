@@ -25,6 +25,8 @@
 
 如果有其他自定义标签请补充此文档
 
+---
+
 ### Comment 相关知识
 
 * **TODO** 暂缺的功能和函数，稍后需要增加
@@ -34,6 +36,8 @@
 * **REVIEW** 需要特别关注，确认这段代码能按照期望的正常工作 ```For example: REVIEW: Are we sure this is how the client does X currently?```
 * 可以使用其他关键词，但是需要在这里标注上
 
+---
+
 ### 编码规范
 
 * [Rails 3.2 Development Standards Guide](https://github.com/xiongbo/rails_standards)
@@ -41,10 +45,14 @@
 * [A community-driven Ruby coding style guide](https://github.com/bbatsov/ruby-style-guide)
 * [Ruby Development Bookmarks](https://github.com/saberma/ruby-dev-bookmarks)
 
+---
+
 ### GEM
 
 * [cocoon](https://github.com/nathanvda/cocoon)
 * [Simple Form](https://github.com/plataformatec/simple_form/)
+
+---
 
 ### 参考
 * [spree](https://github.com/spree/spree)
